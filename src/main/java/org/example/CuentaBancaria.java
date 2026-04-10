@@ -11,7 +11,7 @@ public class CuentaBancaria {
 
     public void depositar(double cantidad) {
         if (cantidad > 0) {
-            saldo += cantidad; // cambio en id para conflicto
+            saldo = saldo+cantidad; // cambio en id para conflicto
         }
     }
    XDDDDDDDDDDDDDDDDDDDDDDD
